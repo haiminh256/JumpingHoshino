@@ -1,6 +1,7 @@
 # Jumping Hoshino
 
 ```bash
+	git submodule update --init --recursive
 	cd bin/
 	cmake ..
 	mingw32-make(window) / make(linux)
