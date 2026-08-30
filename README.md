@@ -12,7 +12,7 @@
 ### Thể loại: Platformer
 ## Hướng dẫn:
 ### Dùng phím A và D để đi trái, phải
-### Space đẻ nhảy
+### Space để nhảy
 ### M để tắt nhạc
 ## Mục tiêu:
 ### Đi đến ô ở góc phải trên cùng
